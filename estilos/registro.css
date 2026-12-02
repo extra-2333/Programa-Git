@@ -1,0 +1,198 @@
+.registro-grid{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:22px;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0;
+    align-items:start;
+}
+
+.registro-roles,
+.contenedor-registro{
+    padding:28px;
+    border-radius:30px;
+    background:#ffffff;
+    box-shadow:0 10px 30px hsla(282,40%,40%,.1);
+}
+
+.registro-roles h3,
+.contenedor-registro h3{
+    font-size:24px;
+    font-weight:800;
+}
+
+.sub{
+    margin-top:6px;
+    color:hsl(277,15%,52%);
+    font-size:14px;
+}
+
+.seleccion-rol{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin:20px 0;
+}
+
+.rol-tarjeta{
+    position:relative;
+    cursor:pointer;
+}
+
+.rol-tarjeta input{
+    position:absolute;
+    opacity:0;
+}
+
+.rol-contenido{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px;
+    border:1px solid hsl(288,40%,87%);
+    border-radius:18px;
+    background:#ffffff;
+}
+
+.rol-contenido strong{
+    display:block;
+    font-size:16px;
+}
+
+.rol-contenido small{
+    color:hsl(277,15%,52%);
+    font-size:12px;
+}
+
+.rol-icono{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:42px;
+    height:42px;
+    flex:none;
+    border-radius:50%;
+    background:hsl(295,50%,93%);
+    color:hsl(274,34%,18%);
+}
+
+.rol-tarjeta input:checked + .rol-contenido{
+    border-color:transparent;
+    background:hsl(295,50%,93%);
+}
+
+.rol-tarjeta input:checked + .rol-contenido .rol-icono{
+    background:#ffffff;
+}
+
+.recomendacion{
+    padding:16px;
+    border-radius:18px;
+    background:hsl(295,50%,93%);
+}
+
+.recomendacion strong{
+    color:hsl(282,70%,36%);
+    font-size:14px;
+}
+
+.recomendacion p{
+    margin-top:8px;
+    color:hsl(277,18%,32%);
+    font-size:13px;
+}
+
+.grupo-control{
+    margin-top:16px;
+}
+
+.grupo-control label{
+    display:block;
+    margin-bottom:8px;
+    color:hsl(282,70%,36%);
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.grupo-control input{
+    width:100%;
+    height:48px;
+    padding:0 16px;
+    border:1px solid hsl(293,70%,90%);
+    border-radius:14px;
+    outline:none;
+    background:#ffffff;
+    color:hsl(274,34%,18%);
+}
+
+.grupo-control input::placeholder{
+    color:hsl(277,15%,55%);
+}
+
+.fila-2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+
+.registro-pie{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin-top:26px;
+}
+
+.registro-pie p{
+    max-width:220px;
+    color:hsl(277,15%,52%);
+    font-size:13px;
+}
+
+.registro-pie button{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:15px 28px;
+    border:none;
+    border-radius:16px;
+    background:hsl(0,100%,78%);
+    color:#ffffff;
+    font-size:14px;
+    font-weight:700;
+    text-transform:uppercase;
+    cursor:pointer;
+    box-shadow:0 10px 22px hsla(0,100%,78%,.4);
+}
+
+.registro-pie button:hover{
+    filter:brightness(.96);
+}
+
+@media (max-width:900px){
+
+.registro-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+}
+
+@media (max-width:600px){
+
+.fila-2{
+    grid-template-columns:minmax(0,1fr);
+    gap:0;
+}
+
+.registro-pie{
+    flex-direction:column;
+    align-items:stretch;
+}
+
+.registro-pie p{
+    max-width:none;
+}
+
+}

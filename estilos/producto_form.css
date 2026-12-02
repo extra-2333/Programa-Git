@@ -1,0 +1,168 @@
+.formulario-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);
+    gap:20px;
+    align-items:start;
+}
+
+.columna{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.fila-2{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:16px;
+}
+
+.fila-3{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:16px;
+}
+
+.info-caja{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 16px;
+    border-radius:14px;
+    background:hsl(295,50%,96%);
+    color:hsl(277,18%,32%);
+    font-size:13px;
+}
+
+.info-caja .icono{
+    color:hsl(282,70%,36%);
+}
+
+.formulario-grid .button-group > *{
+    flex:1;
+}
+
+.estado-activo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:16px;
+    padding:14px;
+    border-radius:16px;
+    background:hsl(150,50%,92%);
+}
+
+.estado-activo small,
+.estado-alerta small{
+    display:block;
+    color:hsl(277,15%,45%);
+    font-size:11px;
+}
+
+.estado-activo strong,
+.estado-alerta strong{
+    font-size:13px;
+}
+
+.estado-activo > div{
+    flex:1;
+}
+
+.acceso-icono{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#ffffff;
+    color:hsl(150,60%,30%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.estado-alerta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:12px;
+    padding:14px;
+    border-radius:16px;
+    background:hsl(295,50%,96%);
+    color:hsl(282,70%,36%);
+}
+
+.estado-alerta > div{
+    color:hsl(274,34%,18%);
+}
+
+.vista-imagen{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:130px;
+    margin:16px 0;
+    border-radius:16px;
+    background:hsl(295,50%,93%);
+}
+
+.vista-circulo{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.vista-circulo .icono{
+    width:30px;
+    height:30px;
+}
+
+.vista-fila{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:10px;
+}
+
+.vista-fila small{
+    color:hsl(277,15%,55%);
+}
+
+.vista-precio{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin-top:10px;
+}
+
+.vista-precio strong{
+    color:hsl(282,70%,36%);
+    font-size:24px;
+    font-weight:800;
+}
+
+.vista-precio s{
+    color:hsl(277,15%,55%);
+    font-size:13px;
+}
+
+@media (max-width:1100px){
+
+.formulario-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+}
+
+@media (max-width:600px){
+
+.fila-2,
+.fila-3{
+    grid-template-columns:minmax(0,1fr);
+    gap:0;
+}
+
+}

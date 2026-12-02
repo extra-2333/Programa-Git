@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/inventario.css">
+</head>
+<body class="boceto menu-fijo">
+
+<header class="barra-superior">
+    <div class="contenedor-logo-desplegable">
+        <span class="hamburguesa"><span></span><span></span><span></span></span>
+        <img id="logo" src="imagenes/logo.jpeg" alt="Logo">
+        <div class="lista-desplegable-logo">
+            <a href="inicio.html">Inicio</a>
+            <a href="productos.html" id="lateral-productos">Productos</a>
+            <a href="inventario.html" id="lateral-inventario" class="activo">Inventario</a>
+            <a href="venta.html" id="lateral-ventas">Venta</a>
+            <a href="reporte.html" id="lateral-reportes">Reporte</a>
+        </div>
+    </div>
+    <div class="contenedor-desplegable">
+        <span id="marcaTitulo">ADMIN</span>
+        <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+        <div id="publico" class="lista-desplegable">
+            <a href="iniciar_sesion.html">Iniciar Sesión</a>
+            <a href="registrarse.html">Registrarse</a>
+        </div>
+        <div id="privado" class="lista-desplegable oculto">
+            <a href="perfil.html" id="menu-perfil">Perfil</a>
+            <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+            <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+        </div>
+    </div>
+</header>
+
+<div class="contenido-principal">
+    <div class="inventario-contenedor">
+        <div class="contenido-busqueda">
+            <input type="search" id="buscarInventario" placeholder="Buscar">
+            <span class="search-icon"><img src="imagenes/buscar.jpeg" alt=""></span>
+        </div>
+        <div class="tabla-contenedor">
+            <table id="inventario-Tabla">
+                <thead>
+                    <tr>
+                        <th>Referencia</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaInventario"></tbody>
+            </table>
+        </div>
+        <div class="button-group">
+            <button class="btn" id="actualizarInventario" onclick="actualizarInventario()">Actualizar Inventario</button>
+        </div>
+        <div class="alerta-stock">
+            <p id="mensajeStock"></p>
+        </div>
+    </div>
+</div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_inventario.js"></script>
+</body>
+</html>

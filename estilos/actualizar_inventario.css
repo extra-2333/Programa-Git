@@ -1,0 +1,262 @@
+.formulario-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);
+    gap:20px;
+    align-items:start;
+}
+
+.columna{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.fila-2{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:16px;
+}
+
+.buscar-fila{
+    display:flex;
+    gap:12px;
+}
+
+.buscar-fila .campo-caja{
+    flex:1;
+    min-width:0;
+}
+
+.buscar-fila .btn{
+    flex:none;
+    padding:13px 16px;
+}
+
+.producto-resumen{
+    flex-wrap:wrap;
+}
+
+.producto-resumen{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin:16px 0 20px;
+    padding:16px;
+    border-radius:16px;
+    background:hsl(295,50%,93%);
+}
+
+.vista-circulo{
+    width:48px;
+    height:48px;
+    flex:none;
+    border-radius:50%;
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.producto-resumen-texto{
+    flex:1;
+}
+
+.producto-resumen-texto strong{
+    display:block;
+    font-size:16px;
+}
+
+.producto-resumen small,
+.tipo-tarjeta small,
+.ecuacion small,
+.movimiento small{
+    display:block;
+    color:hsl(277,15%,52%);
+    font-size:11px;
+}
+
+.stock-actual{
+    text-align:right;
+}
+
+.stock-actual strong{
+    color:hsl(282,70%,36%);
+    font-size:24px;
+    font-weight:800;
+}
+
+.tipo-movimiento{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:14px;
+}
+
+.tipo-opcion{
+    position:relative;
+    cursor:pointer;
+}
+
+.tipo-opcion input{
+    position:absolute;
+    opacity:0;
+}
+
+.tipo-tarjeta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 16px;
+    border:1px solid hsl(288,40%,87%);
+    border-radius:14px;
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+}
+
+.tipo-tarjeta > span:nth-child(2){
+    flex:1;
+    color:hsl(274,34%,18%);
+    text-transform:none;
+}
+
+.tipo-tarjeta strong{
+    font-size:14px;
+    text-transform:uppercase;
+}
+
+.tipo-tarjeta > .icono:last-child{
+    visibility:hidden;
+}
+
+.tipo-opcion input:checked + .tipo-tarjeta{
+    background:hsl(282,70%,36%);
+    border-color:hsl(282,70%,36%);
+    color:#ffffff;
+}
+
+.tipo-opcion input:checked + .tipo-tarjeta > span:nth-child(2),
+.tipo-opcion input:checked + .tipo-tarjeta small{
+    color:#ffffff;
+}
+
+.tipo-opcion input:checked + .tipo-tarjeta > .icono:last-child{
+    visibility:visible;
+}
+
+.formulario-grid .button-group > *{
+    flex:1;
+}
+
+.ecuacion{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    margin:16px 0;
+    padding:14px;
+    border-radius:16px;
+    background:hsl(150,50%,92%);
+    color:hsl(150,60%,30%);
+    text-align:center;
+}
+
+.ecuacion strong{
+    display:block;
+    color:hsl(274,34%,18%);
+    font-size:26px;
+    font-weight:800;
+}
+
+.ecuacion-verde strong{
+    color:hsl(150,60%,30%);
+}
+
+.ecuacion > div:last-child strong{
+    color:hsl(282,70%,36%);
+}
+
+.info-caja{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 16px;
+    border-radius:14px;
+    background:hsl(295,50%,96%);
+    color:hsl(277,18%,32%);
+    font-size:13px;
+}
+
+.info-caja .icono{
+    color:hsl(282,70%,36%);
+}
+
+.movimiento{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:12px 0;
+}
+
+.movimiento-icono{
+    width:34px;
+    height:34px;
+    flex:none;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.movimiento-icono.entrada{
+    background:hsl(150,50%,92%);
+    color:hsl(150,60%,30%);
+}
+
+.movimiento-icono.salida{
+    background:hsl(0,100%,95%);
+    color:hsl(0,100%,72%);
+}
+
+.movimiento > div{
+    flex:1;
+}
+
+.movimiento strong{
+    font-size:13px;
+}
+
+.movimiento .delta{
+    font-size:12px;
+    font-weight:700;
+}
+
+.movimiento .delta.entrada{
+    color:hsl(150,60%,30%);
+}
+
+.movimiento .delta.salida{
+    color:hsl(0,100%,72%);
+}
+
+.vacio{
+    padding:14px 0;
+    color:hsl(277,15%,55%);
+    font-size:13px;
+}
+
+@media (max-width:1100px){
+
+.formulario-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+}
+
+@media (max-width:600px){
+
+.fila-2,
+.tipo-movimiento{
+    grid-template-columns:minmax(0,1fr);
+    gap:12px;
+}
+
+}

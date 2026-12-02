@@ -1,0 +1,176 @@
+.confirmacion-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);
+    gap:20px;
+    align-items:start;
+}
+
+.columna{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.recibo-titulo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding-bottom:18px;
+    border-bottom:1px solid hsl(288,40%,92%);
+}
+
+.recibo-titulo > div{
+    flex:1;
+}
+
+.marca-icono{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    background:hsl(282,70%,36%);
+    color:#ffffff;
+}
+
+.recibo-datos{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:14px;
+    margin:18px 0;
+}
+
+.recibo-datos small{
+    display:block;
+    color:hsl(277,15%,52%);
+    font-size:11px;
+    font-weight:700;
+}
+
+.recibo-datos strong{
+    font-size:14px;
+}
+
+th.derecha,
+td.derecha{
+    text-align:right;
+}
+
+td small{
+    display:block;
+    color:hsl(277,15%,55%);
+    font-size:11px;
+}
+
+.recibo-totales{
+    margin:18px 0;
+}
+
+.recibo-totales > div{
+    display:flex;
+    justify-content:space-between;
+    padding:5px 0;
+    font-size:14px;
+}
+
+.recibo-total{
+    margin-top:8px;
+    padding-top:12px !important;
+    border-top:1px solid hsl(288,40%,88%);
+    font-size:16px;
+}
+
+.recibo-total strong:last-child{
+    color:hsl(282,70%,36%);
+    font-size:30px;
+    font-weight:800;
+}
+
+.texto-rojo{
+    color:hsl(0,100%,72%);
+}
+
+.info-caja{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:14px 16px;
+    border-radius:14px;
+    background:hsl(295,50%,96%);
+    color:hsl(277,18%,32%);
+    font-size:13px;
+}
+
+.info-caja .icono{
+    color:hsl(282,70%,36%);
+}
+
+.auth-icono{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:54px;
+    height:54px;
+    margin-bottom:18px;
+    border-radius:50%;
+    background:hsl(150,50%,92%);
+    color:hsl(150,60%,30%);
+}
+
+.pago-caja{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:16px;
+    border-radius:16px;
+    background:hsl(295,50%,93%);
+}
+
+.pago-caja small{
+    display:block;
+    color:hsl(277,15%,52%);
+    font-size:11px;
+}
+
+.vista-circulo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:46px;
+    height:46px;
+    flex:none;
+    border-radius:50%;
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+}
+
+.acciones-venta{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:12px;
+    margin-top:16px;
+}
+
+@media (max-width:1100px){
+
+.confirmacion-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+}
+
+@media print{
+
+.barra-superior,
+.encabezado-pagina,
+.columna{
+    display:none !important;
+}
+
+.confirmacion-grid{
+    display:block;
+}
+
+}

@@ -1,0 +1,220 @@
+body.boceto{
+    background:hsl(296,70%,87%);
+}
+
+body.boceto .barra-superior{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    width:100%;
+    height:44px;
+    padding:0;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    background:hsl(280,35%,64%);
+    border:none;
+}
+
+body.boceto .contenedor-logo-desplegable{
+    width:auto;
+    height:100%;
+    flex-direction:row;
+    align-items:center;
+    gap:14px;
+}
+
+.hamburguesa{
+    width:44px;
+    height:44px;
+    padding:9px 6px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    background:#ffffff;
+}
+
+.hamburguesa span{
+    height:7px;
+    border-radius:4px;
+    background:#1a1a1a;
+}
+
+body.boceto img#logo{
+    width:34px;
+    height:34px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+body.boceto .lista-desplegable-logo{
+    position:fixed;
+    top:44px;
+    left:0;
+    bottom:0;
+    width:158px;
+    margin:0;
+    padding-top:26px;
+    flex-direction:column;
+    gap:0;
+    background:hsl(295,50%,93%);
+}
+
+body.boceto .lista-desplegable-logo a{
+    flex:none;
+    flex-direction:row;
+    justify-content:center;
+    padding:15px 4px;
+    border-radius:0;
+    background:none;
+    color:#000000;
+    font-size:19px;
+    font-weight:400;
+}
+
+body.boceto .lista-desplegable-logo a.activo{
+    background:none;
+    color:#000000;
+    font-weight:700;
+}
+
+body.boceto .contenedor-desplegable{
+    position:relative;
+    top:auto;
+    right:auto;
+    display:flex;
+    align-items:center;
+    gap:4px;
+    margin:0 10px 0 0;
+}
+
+body.boceto #marcaTitulo{
+    color:#000000;
+    font-size:20px;
+}
+
+body.boceto img#boton{
+    width:36px;
+    height:36px;
+}
+
+body.boceto .lista-desplegable{
+    top:46px;
+    bottom:auto;
+    left:auto;
+    right:0;
+    min-width:180px;
+}
+
+body.boceto .contenido-principal{
+    min-height:100vh;
+    margin-top:44px;
+    margin-left:158px;
+    padding:50px 30px 24px 34px;
+    display:flex;
+    flex-direction:column;
+}
+
+.inventario-contenedor{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+body.boceto .contenido-busqueda{
+    width:490px;
+    max-width:100%;
+    margin:0 auto 56px;
+}
+
+body.boceto .contenido-busqueda input{
+    height:36px;
+    padding:0 40px 0 20px;
+    border:none;
+}
+
+body.boceto .tabla-contenedor{
+    border:none;
+    border-radius:0;
+    background:none;
+}
+
+body.boceto table{
+    border-collapse:separate;
+    border-spacing:8px 0;
+    margin:0 -8px;
+    width:calc(100% + 16px);
+}
+
+body.boceto thead{
+    background:none;
+    color:#000000;
+}
+
+body.boceto th{
+    padding:8px 4px;
+    background:hsl(300,100%,99%);
+    font-size:14px;
+    font-weight:400;
+    text-align:center;
+}
+
+body.boceto td{
+    padding:22px 4px;
+    border:none;
+    background:hsl(300,100%,99%);
+    text-align:center;
+}
+
+body.boceto tbody tr:nth-child(even) td{
+    background:hsl(295,100%,97%);
+}
+
+body.boceto .button-group{
+    margin-top:32px;
+}
+
+body.boceto .btn{
+    padding:14px 8px;
+    border-radius:10px;
+    background:hsl(0,100%,78%);
+    color:#000000;
+    font-size:19px;
+    font-weight:400;
+    box-shadow:none;
+}
+
+body.boceto .alerta-stock{
+    margin-top:auto;
+    padding:12px;
+    border-radius:10px;
+    background:hsl(0,100%,78%);
+    font-size:20px;
+    font-weight:400;
+}
+
+body.boceto .alerta-stock.sin-alerta{
+    background:hsl(150,50%,86%);
+}
+
+body.boceto .alerta-stock p{
+    max-width:none;
+}
+
+@media (max-width:600px){
+
+body.boceto .lista-desplegable-logo{
+    width:112px;
+}
+
+body.boceto .lista-desplegable-logo a{
+    font-size:14px;
+}
+
+body.boceto .contenido-principal{
+    margin-left:112px;
+    padding:30px 12px 24px;
+}
+
+}

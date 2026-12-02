@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link id="jpeg" rel="icon" type="jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/login.css">
+</head>
+
+<body class="auth">
+
+    <header class="auth-cabecera">
+        <div class="auth-marca">
+            <img id="logo" src="imagenes/logo.jpeg" alt="Logo">
+            <div>
+                <strong>USUARIO</strong>
+                <small>Acceso seguro</small>
+            </div>
+        </div>
+        <a class="pastilla" href="recuperar_contrasena.html">Has olvidado tu contraseña</a>
+    </header>
+
+    <div class="contenido-principal auth-grid">
+
+        <div class="contenedor-login">
+
+            <h2>Iniciar Sesión</h2>
+            <p class="sub">Ingresa tus credenciales para continuar.</p>
+
+            <form id="form-login">
+
+                <div class="grupo-control">
+                    <label for="usuario">Usuario</label>
+                    <div class="campo-caja">
+                        <span class="icono i-usuario"></span>
+                        <input type="text" id="usuario" placeholder="Ingresa tu usuario" required>
+                    </div>
+                    <label for="clave">Contraseña</label>
+                    <div class="campo-caja">
+                        <span class="icono i-candado"></span>
+                        <input type="password" id="clave" placeholder="Ingresa tu contraseña" required>
+                    </div>
+                    <button type="submit">Iniciar Sesión</button>
+                    <div id="registro">
+                        <a class="registro" href="registrarse.html">Registrarte aquí</a>
+                    </div>
+                </div>
+
+            </form>
+
+            <p id="mensaje"></p>
+
+        </div>
+
+        <aside class="auth-lateral">
+            <h2>Bienvenido de regreso</h2>
+            <p>Accede a tu cuenta con una experiencia más clara, moderna y profesional.</p>
+            <div class="fichas">
+                <span>Acceso rápido</span>
+                <span>Seguro</span>
+                <span>Consistente</span>
+            </div>
+            <small>Diseño moderno y funcional para tu sesión.</small>
+        </aside>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+#usuarios-Tabla td.rol-admin{
+    color:hsl(282,70%,36%);
+    font-weight:700;
+}
+
+#usuarios-Tabla td.rol-vendedor{
+    color:hsl(210,70%,45%);
+    font-weight:700;
+}
+
+#usuarios-Tabla td.rol-general{
+    color:hsl(277,15%,40%);
+    font-weight:700;
+}
+
+.acciones button.btn-eliminar{
+    background:hsl(0,100%,95%);
+    color:hsl(0,65%,52%);
+}
+
+.acciones button.btn-eliminar:disabled{
+    opacity:.4;
+    cursor:not-allowed;
+}

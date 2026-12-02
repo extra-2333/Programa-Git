@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actualizar Inventario</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/actualizar_inventario.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario" class="activo"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-capas"></span></span>
+            <div class="encabezado-texto">
+                <h2>Actualizar inventario</h2>
+                <p>Registra entradas, salidas y ajustes manteniendo la trazabilidad del stock.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <span class="encabezado-etiqueta">Bodega principal</span>
+            </div>
+        </div>
+
+        <div class="formulario-grid">
+
+            <div class="columna">
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <div>
+                            <h3>Buscar producto</h3>
+                            <p class="sub">Usa la referencia, el nombre o el código de barras.</p>
+                        </div>
+                        <span class="etiqueta" id="conteoSeleccion">0 seleccionados</span>
+                    </div>
+                    <div class="buscar-fila">
+                        <div class="campo-caja">
+                            <span class="icono i-lupa"></span>
+                            <input type="text" id="buscarMovimiento" list="listaProductosMov" placeholder="Referencia o nombre">
+                            <span class="icono i-codigo"></span>
+                        </div>
+                        <button class="btn btn-primario" id="btnBuscarProducto"><span class="icono i-lupa"></span>Buscar</button>
+                    </div>
+                    <datalist id="listaProductosMov"></datalist>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Nuevo movimiento</h3>
+                    <p class="sub">Completa la operación que modificará el inventario.</p>
+
+                    <div class="producto-resumen">
+                        <span class="vista-circulo"><span class="icono i-taza"></span></span>
+                        <div class="producto-resumen-texto">
+                            <strong id="movNombre">Sin producto</strong>
+                            <small id="movDetalle">Selecciona un producto</small>
+                        </div>
+                        <div class="stock-actual">
+                            <small>STOCK ACTUAL</small>
+                            <strong id="movStock">0 un.</strong>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label>Tipo de movimiento</label>
+                        <div class="tipo-movimiento">
+                            <label class="tipo-opcion">
+                                <input type="radio" name="tipoMov" value="entrada" checked>
+                                <span class="tipo-tarjeta">
+                                    <span class="icono i-descarga"></span>
+                                    <span><strong>Entrada</strong><small>Aumenta existencias</small></span>
+                                    <span class="icono i-check"></span>
+                                </span>
+                            </label>
+                            <label class="tipo-opcion">
+                                <input type="radio" name="tipoMov" value="salida">
+                                <span class="tipo-tarjeta">
+                                    <span class="icono i-subida"></span>
+                                    <span><strong>Salida</strong><small>Reduce existencias</small></span>
+                                    <span class="icono i-check"></span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="fila-2">
+                        <div class="campo">
+                            <label for="cantidadMov">Cantidad</label>
+                            <div class="campo-caja">
+                                <span>#</span>
+                                <input type="number" id="cantidadMov" min="1" value="1">
+                                <span class="unidad">UN.</span>
+                            </div>
+                        </div>
+                        <div class="campo">
+                            <label for="motivoMov">Motivo</label>
+                            <div class="campo-caja">
+                                <select id="motivoMov"></select>
+                                <span class="icono i-chevron"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="notaMov">Nota del movimiento</label>
+                        <div class="campo-caja alta">
+                            <textarea id="notaMov"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <a class="btn btn-contorno" href="inventario.html"><span class="icono i-cerrar"></span>Cancelar</a>
+                        <button class="btn" id="btnConfirmarMovimiento"><span class="icono i-check"></span>Confirmar movimiento</button>
+                    </div>
+                    <p id="mensajeMovimiento"></p>
+                </div>
+
+            </div>
+
+            <div class="columna">
+
+                <div class="tarjeta">
+                    <h3>Confirmación</h3>
+                    <p class="sub">Vista previa antes de guardar.</p>
+                    <div class="ecuacion">
+                        <div><small>ACTUAL</small><strong id="prevActual">0</strong></div>
+                        <span id="prevSigno">+</span>
+                        <div class="ecuacion-verde"><small id="prevEtiqueta">ENTRADA</small><strong id="prevCambio">0</strong></div>
+                        <span>=</span>
+                        <div><small>NUEVO</small><strong id="prevNuevo">0</strong></div>
+                    </div>
+                    <div class="info-caja">
+                        <span class="icono i-escudo"></span>
+                        <span id="prevMensaje">Movimiento validado. No genera stock negativo.</span>
+                    </div>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <div>
+                            <h3>Últimos movimientos</h3>
+                            <p class="sub">Historial reciente del producto.</p>
+                        </div>
+                    </div>
+                    <div id="listaMovimientos"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_actualizar_inventario.js"></script>
+
+</body>
+
+</html>

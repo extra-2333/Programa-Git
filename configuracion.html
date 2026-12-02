@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración</title>
+    <link id="jpeg" rel="icon" type="jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/configuracion.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html" class="activo"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion" class="activo">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-engranaje"></span></span>
+            <div class="encabezado-texto">
+                <h2>Configuración - Gestión de Usuarios</h2>
+                <p>Administra las cuentas registradas en el sistema.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <div class="contenido-busqueda">
+                    <span class="icono i-lupa"></span>
+                    <input type="search" id="buscarUsuario" placeholder="Buscar usuario">
+                </div>
+            </div>
+        </div>
+
+        <div class="tabla-contenedor">
+            <table id="usuarios-Tabla">
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Documento</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaUsuarios">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="mensajeConfiguracion"></p>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_configuracion.js"></script>
+
+</body>
+
+</html>

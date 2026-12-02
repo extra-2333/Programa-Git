@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso administrativo</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/login.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <div class="contenedor-logo-desplegable">
+            <img id="logo" src="imagenes/logo.jpeg" alt="Logo">
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogo.html" id="lateral-catalogo">Catálogo</a>
+                <a href="inventario.html" id="lateral-inventario">Inventario</a>
+                <a href="venta.html" id="lateral-ventas">Venta</a>
+                <a href="reporte.html" id="lateral-reportes">Reporte</a>
+            </div>
+        </div>
+        <div class="contenedor-desplegable">
+            <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+    </header>
+    <div class="contenido-principal">
+        <div class="contenedor-login">
+            <div class="imagen">
+                <img id="imagen" src="imagenes/inicio_sesion.jpeg" alt="Acceso administrativo">
+            </div>
+            <h1>Acceso administrativo</h1>
+            <form id="form-login" data-rol-requerido="admin">
+                <div class="grupo-control">
+                    <label for="usuario">Usuario</label>
+                    <input type="text" id="usuario" required>
+                    <label for="clave">Contraseña</label>
+                    <input type="password" id="clave" required>
+                    <button type="submit">Iniciar sesión</button>
+                    <div id="registro">
+                        <a class="registro" href="iniciar_sesion.html">Acceso de usuario</a>
+                    </div>
+                </div>
+            </form>
+            <p id="mensaje"></p>
+        </div>
+    </div>
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+</body>
+</html>

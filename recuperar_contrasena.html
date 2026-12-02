@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña</title>
+    <link id="jpeg" rel="icon" type="jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/login.css">
+</head>
+
+<body class="auth">
+
+    <header class="auth-cabecera">
+        <div class="auth-marca">
+            <img id="logo" src="imagenes/logo.jpeg" alt="Logo">
+            <div>
+                <strong>USUARIO</strong>
+                <small>Acceso seguro</small>
+            </div>
+        </div>
+        <span class="pastilla"><span class="icono i-escudo"></span>Recuperación segura</span>
+    </header>
+
+    <div class="contenido-principal auth-grid">
+
+        <div class="contenedor-login">
+
+            <span class="auth-icono"><span class="icono i-llave"></span></span>
+            <h2>Recupera tu contraseña</h2>
+            <p class="sub">Ingresa tu usuario y tu número de documento para restablecer el acceso a tu cuenta.</p>
+
+            <form id="form-recuperar">
+
+                <div class="grupo-control">
+                    <label for="usuario">Usuario</label>
+                    <div class="campo-caja">
+                        <span class="icono i-arroba"></span>
+                        <input type="text" id="usuario" placeholder="ej. admin" required>
+                    </div>
+
+                    <label for="numero-id">Numero Documento</label>
+                    <div class="campo-caja">
+                        <span class="icono i-codigo"></span>
+                        <input type="text" id="numero-id" required>
+                    </div>
+
+                    <label for="nueva-clave">Nueva Contraseña</label>
+                    <div class="campo-caja">
+                        <span class="icono i-candado"></span>
+                        <input type="password" id="nueva-clave" required>
+                    </div>
+
+                    <label for="confirmar-clave">Confirmar Contraseña</label>
+                    <div class="campo-caja">
+                        <span class="icono i-candado"></span>
+                        <input type="password" id="confirmar-clave" required>
+                    </div>
+
+                    <div class="info-caja">
+                        <span class="icono i-info"></span>
+                        <span>Si los datos coinciden, tu contraseña se actualizará de inmediato.</span>
+                    </div>
+
+                    <button type="submit"><span class="icono i-enviar"></span>Restablecer Contraseña</button>
+
+                    <div id="registro">
+                        <a class="registro btn-volver" href="iniciar_sesion.html"><span class="icono i-flechaizq"></span>Volver a iniciar sesión</a>
+                    </div>
+                </div>
+
+            </form>
+
+            <p id="mensaje"></p>
+
+        </div>
+
+        <aside class="auth-lateral">
+            <small class="sobretitulo">Siguiente paso</small>
+            <h2>Vuelve a operar sin perder tiempo</h2>
+            <p>El proceso es breve y mantiene protegidos los datos de tu negocio.</p>
+            <div class="pasos-auth">
+                <div><span class="icono i-sobre"></span><div><strong>Verifica tus datos</strong><small>Usuario y documento deben coincidir con tu registro.</small></div></div>
+                <div><span class="icono i-reloj"></span><div><strong>Disponible al instante</strong><small>El cambio se aplica en cuanto confirmas.</small></div></div>
+                <div><span class="icono i-escudo"></span><div><strong>Crea una nueva clave</strong><small>Elige una contraseña de mínimo 8 caracteres.</small></div></div>
+            </div>
+            <div class="ayuda-auth">
+                <span class="icono i-soporte"></span>
+                <div><strong>¿No recuerdas tus datos?</strong><small>Contacta al administrador principal para validar tu identidad.</small></div>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_recuperar.js"></script>
+
+</body>
+
+</html>

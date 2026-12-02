@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta Confirmada</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/venta_confirmada.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas" class="activo"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-bolsa"></span></span>
+            <div class="encabezado-texto">
+                <h2>Venta confirmada</h2>
+                <p>La operación se registró correctamente y el inventario fue actualizado.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <span class="etiqueta etiqueta-verde">Pago aprobado</span>
+            </div>
+        </div>
+
+        <div class="confirmacion-grid">
+
+            <div class="tarjeta">
+                <div class="recibo-titulo">
+                    <span class="marca-icono"><span class="icono i-recibo"></span></span>
+                    <div>
+                        <h3>RECIBO DE VENTA</h3>
+                        <p class="sub" id="reciboDetalle"></p>
+                    </div>
+                    <span class="etiqueta etiqueta-verde">Completada</span>
+                </div>
+
+                <div class="recibo-datos">
+                    <div><small>VENDEDOR</small><strong id="reciboVendedor"></strong></div>
+                    <div><small>CLIENTE</small><strong>Consumidor final</strong></div>
+                    <div><small>CAJA</small><strong>Caja 01</strong></div>
+                </div>
+
+                <div class="tabla-contenedor">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Cantidad</th>
+                                <th class="derecha">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody id="reciboLineas"></tbody>
+                    </table>
+                </div>
+
+                <div class="recibo-totales">
+                    <div><span>Subtotal</span><span id="reciboSubtotal"></span></div>
+                    <div><span id="reciboDescuentoEtiqueta">Descuento</span><span class="texto-rojo" id="reciboDescuento"></span></div>
+                    <div class="recibo-total"><strong>TOTAL</strong><strong id="reciboTotal"></strong></div>
+                </div>
+
+                <div class="info-caja">
+                    <span class="icono i-escudo"></span>
+                    <span id="reciboComprobante"></span>
+                </div>
+            </div>
+
+            <div class="columna">
+
+                <div class="tarjeta">
+                    <span class="auth-icono"><span class="icono i-check"></span></span>
+                    <h3>¡Pago recibido!</h3>
+                    <p class="sub" id="pagoResumen"></p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <div>
+                            <h3>Método de pago</h3>
+                            <p class="sub">Información de la transacción.</p>
+                        </div>
+                        <span class="etiqueta" id="metodoEtiqueta"></span>
+                    </div>
+                    <div class="pago-caja">
+                        <span class="vista-circulo"><span class="icono i-dinero"></span></span>
+                        <div><strong id="metodoTexto"></strong><small id="metodoDetalle"></small></div>
+                    </div>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>¿Qué deseas hacer ahora?</h3>
+                    <p class="sub">Puedes imprimir el comprobante o continuar vendiendo.</p>
+                    <div class="acciones-venta">
+                        <button class="btn btn-contorno" id="btnImprimir"><span class="icono i-impresora"></span>Imprimir</button>
+                        <a class="btn" href="venta.html"><span class="icono i-mas"></span>Nueva venta</a>
+                        <button class="btn btn-suave" id="btnEnviar"><span class="icono i-sobre"></span>Enviar</button>
+                        <button class="btn btn-suave" id="btnDescargar"><span class="icono i-descarga"></span>Descargar PDF</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_venta_confirmada.js"></script>
+
+</body>
+
+</html>

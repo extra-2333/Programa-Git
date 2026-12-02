@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venta</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/venta.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas" class="activo"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-bolsa"></span></span>
+            <div class="encabezado-texto">
+                <h2>Punto de Venta</h2>
+                <p>Registra productos, aplica descuentos y confirma el pago.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <span class="encabezado-etiqueta" id="etiquetaCaja">Caja 01</span>
+            </div>
+        </div>
+
+        <div class="pos-grid">
+
+            <div class="pos-columna">
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <h3>Buscar producto</h3>
+                        <span class="etiqueta"><span class="icono i-codigo"></span>Escanear</span>
+                    </div>
+                    <div class="campo-caja buscar-caja">
+                        <span class="icono i-lupa"></span>
+                        <input type="search" id="buscarProductoVenta" placeholder="Buscar por referencia o nombre">
+                        <span class="icono i-camara"></span>
+                    </div>
+                    <div class="grid-productos-venta" id="listaProductosVenta"></div>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <h3>Descuento</h3>
+                        <span class="etiqueta" id="etiquetaDescuento">0%</span>
+                    </div>
+                    <div class="descuentos-rapidos">
+                        <button type="button" class="descuento-rapido" data-descuento="5">5%</button>
+                        <button type="button" class="descuento-rapido" data-descuento="10">10%</button>
+                        <button type="button" class="descuento-rapido" data-descuento="15">15%</button>
+                        <button type="button" class="descuento-rapido" data-descuento="20">20%</button>
+                    </div>
+                    <div class="campo-caja">
+                        <span class="icono i-alerta"></span>
+                        <input type="text" id="referenciaDescuento" placeholder="Ingrese referencia o % de descuento">
+                    </div>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Método de pago</h3>
+                    <div class="metodo-pago-grupo">
+                        <button type="button" class="metodo-pago activo" id="pagoEfectivo" data-metodo="Efectivo"><strong>EFECTIVO</strong><small>Seleccionado</small></button>
+                        <button type="button" class="metodo-pago" id="pagoTarjeta" data-metodo="Tarjeta"><strong>TARJETA</strong><small>Disponible</small></button>
+                    </div>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="tarjeta-cabecera">
+                        <h3>Teclado</h3>
+                        <span class="etiqueta" id="etiquetaModo">Cantidad</span>
+                    </div>
+                    <div class="teclado-modos">
+                        <button type="button" class="modo-btn activo" data-modo="cantidad">QTY</button>
+                        <button type="button" class="modo-btn" data-modo="descuento">DISC</button>
+                        <button type="button" class="modo-btn" data-modo="precio">PRICE</button>
+                    </div>
+                    <input type="text" id="pantallaTeclado" class="pos-input-linea" readonly value="1">
+
+                    <div class="teclado-numerico">
+                    <button type="button" class="tecla" data-tecla="1">1</button>
+                    <button type="button" class="tecla" data-tecla="2">2</button>
+                    <button type="button" class="tecla" data-tecla="3">3</button>
+                    <button type="button" class="tecla" data-tecla="4">4</button>
+                    <button type="button" class="tecla" data-tecla="5">5</button>
+                    <button type="button" class="tecla" data-tecla="6">6</button>
+                    <button type="button" class="tecla" data-tecla="7">7</button>
+                    <button type="button" class="tecla" data-tecla="8">8</button>
+                    <button type="button" class="tecla" data-tecla="9">9</button>
+                    <button type="button" class="tecla" data-tecla="0">0</button>
+                    <button type="button" class="tecla" data-tecla=".">.</button>
+                        <button type="button" class="tecla" id="btnLimpiarTecla">C</button>
+                        <button type="button" class="tecla tecla-borrar" id="btnBorrarTecla">⌫</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pos-columna">
+
+                <div class="tarjeta pos-boleta">
+                    <h3>Detalle de Venta</h3>
+                    <div class="carrito-items" id="carritoItems">
+                        <p class="carrito-vacio">No hay productos agregados</p>
+                    </div>
+
+                    <div class="pos-totales">
+                        <div class="total-fila">
+                            <span>Subtotal</span>
+                            <span id="subtotalVenta">$0</span>
+                        </div>
+                        <div class="total-fila">
+                            <span>Descuento</span>
+                            <span id="descuentoVenta">$0</span>
+                        </div>
+                        <div class="total-fila total-final">
+                            <span>TOTAL</span>
+                            <span id="totalVenta">$0</span>
+                        </div>
+                    </div>
+
+                    <div class="pos-botones">
+                        <button class="btn btn-pagar" id="btnRegistrarVenta"><span class="icono i-check"></span>Pagar / Confirmar</button>
+                        <button class="btn btn-contorno btn-cancelar" id="btnCancelarVenta"><span class="icono i-cerrar"></span>Cancelar</button>
+                    </div>
+                    <p id="mensajeVenta"></p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Últimas ventas</h3>
+                    <p class="sub">Movimientos recientes del punto de venta.</p>
+                    <div class="tabla-contenedor">
+                        <table id="ventas-Tabla">
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Producto</th>
+                                    <th>Cantidad</th>
+                                    <th>Total</th>
+                                    <th>Vendedor</th>
+                                    <th>Comprobante</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tablaVentas"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_venta.js"></script>
+
+</body>
+
+</html>

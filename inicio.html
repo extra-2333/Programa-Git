@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link id="jpeg" rel="icon" type="jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/inicio.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html" class="activo"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-inicio"></span></span>
+            <div class="encabezado-texto">
+                <h2 id="saludoInicio">Sistema de Gestión</h2>
+                <p id="mensajeBienvenida">Bienvenido. Inicia sesión o regístrate para acceder a las funciones del sistema.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <a class="btn oculto" id="btnNuevaVenta" href="venta.html"><span class="icono i-mas"></span>Nueva venta</a>
+            </div>
+        </div>
+
+        <div id="contenido">
+            <a class="as" href="productos.html">Ver Productos</a>
+            <a class="as" href="iniciar_sesion.html" id="btnIrLogin">Iniciar Sesión</a>
+        </div>
+
+        <div id="panelResumen" class="oculto">
+
+            <div class="resumen-grid">
+                <div class="tarjeta kpi">
+                    <div class="kpi-fila"><span>Ventas de hoy</span><span class="kpi-icono kpi-rojo"><span class="icono i-dinero"></span></span></div>
+                    <strong id="kpiVentasHoy">$0</strong>
+                    <small class="texto-rojo" id="kpiVentasHoySub">Sin ventas ayer</small>
+                </div>
+                <div class="tarjeta kpi">
+                    <div class="kpi-fila"><span>Productos</span><span class="kpi-icono kpi-lila"><span class="icono i-caja"></span></span></div>
+                    <strong id="kpiProductos">0</strong>
+                    <small class="texto-lila" id="kpiProductosSub">0 referencias activas</small>
+                </div>
+                <div class="tarjeta kpi">
+                    <div class="kpi-fila"><span>Inventario bajo</span><span class="kpi-icono kpi-ambar"><span class="icono i-alerta"></span></span></div>
+                    <strong id="kpiBajo">0</strong>
+                    <small class="texto-ambar" id="kpiBajoSub">0 requieren atención</small>
+                </div>
+                <div class="tarjeta kpi">
+                    <div class="kpi-fila"><span>Ventas</span><span class="kpi-icono kpi-verde"><span class="icono i-bolsa"></span></span></div>
+                    <strong id="kpiVentas">0</strong>
+                    <small class="texto-verde" id="kpiVentasSub">Sin ventas ayer</small>
+                </div>
+            </div>
+
+            <div class="inicio-grid">
+
+                <div class="inicio-col">
+                    <div class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <div>
+                                <h3>Ventas de la semana</h3>
+                                <p class="sub">Rendimiento diario frente al período anterior.</p>
+                            </div>
+                            <span class="etiqueta" id="variacionSemana">0%</span>
+                        </div>
+                        <div class="semana-barras" id="barrasSemana"></div>
+                    </div>
+
+                    <div class="tarjeta">
+                        <h3>Accesos rápidos</h3>
+                        <p class="sub">Tareas frecuentes del equipo administrativo.</p>
+                        <div class="accesos-grid">
+                            <a class="acceso" href="producto_form.html"><span class="acceso-icono"><span class="icono i-caja"></span></span>Registrar producto</a>
+                            <a class="acceso" href="actualizar_inventario.html"><span class="acceso-icono"><span class="icono i-capas"></span></span>Actualizar stock</a>
+                            <a class="acceso" href="reporte.html"><span class="acceso-icono"><span class="icono i-grafico"></span></span>Ver reportes</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="inicio-col">
+                    <div class="tarjeta">
+                        <div class="tarjeta-cabecera">
+                            <div>
+                                <h3>Inventario bajo</h3>
+                                <p class="sub">Productos por debajo del mínimo.</p>
+                            </div>
+                            <span class="etiqueta" id="alertasBajo">0 alertas</span>
+                        </div>
+                        <div id="listaBajo"></div>
+                        <a class="btn btn-contorno ancho" href="inventario.html">Revisar inventario</a>
+                    </div>
+
+                    <div class="tarjeta">
+                        <h3>Actividad reciente</h3>
+                        <p class="sub">Últimos movimientos registrados.</p>
+                        <div id="listaActividad"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_inicio.js"></script>
+
+</body>
+
+</html>

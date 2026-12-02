@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación de venta</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/confirmacion_venta.css">
+</head>
+<body>
+    <header class="barra-superior">
+        <div class="contenedor-logo-desplegable">
+            <img id="logo" src="imagenes/logo.jpeg" alt="Logo">
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="catalogo.html" id="lateral-catalogo">Catálogo</a>
+                <a href="inventario.html" id="lateral-inventario">Inventario</a>
+                <a href="venta.html" id="lateral-ventas">Venta</a>
+                <a href="reporte.html" id="lateral-reportes">Reporte</a>
+            </div>
+        </div>
+        <div class="contenedor-desplegable">
+            <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+    </header>
+    <main class="contenido-principal">
+        <section class="confirmacion-contenedor" id="confirmacionVenta">
+            <div class="confirmacion-icono" aria-hidden="true">✓</div>
+            <h1>Venta confirmada</h1>
+            <p class="confirmacion-mensaje">La venta se registró correctamente.</p>
+            <div class="confirmacion-datos">
+                <div><span>Fecha</span><strong id="fechaConfirmacion"></strong></div>
+                <div><span>Vendedor</span><strong id="vendedorConfirmacion"></strong></div>
+                <div><span>Método de pago</span><strong id="metodoConfirmacion"></strong></div>
+            </div>
+            <div class="confirmacion-tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr><th>Producto</th><th>Cant.</th><th>Precio</th><th>Total</th></tr>
+                    </thead>
+                    <tbody id="lineasConfirmacion"></tbody>
+                </table>
+            </div>
+            <div class="confirmacion-total">
+                <span>Total pagado</span>
+                <strong id="totalConfirmacion"></strong>
+            </div>
+            <div class="confirmacion-acciones">
+                <button type="button" class="btn-imprimir" id="btnImprimirComprobante">Imprimir comprobante</button>
+                <a class="btn-venta" href="venta.html">Volver al punto de venta</a>
+            </div>
+        </section>
+        <section class="confirmacion-contenedor confirmacion-vacia oculto" id="sinConfirmacion">
+            <h1>No hay una venta para mostrar</h1>
+            <a class="btn-venta" href="venta.html">Ir al punto de venta</a>
+        </section>
+    </main>
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_confirmacion_venta.js"></script>
+</body>
+</html>

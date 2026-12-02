@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link id="jpeg" rel="icon" type="jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/perfil.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html" class="activo"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil" class="activo">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-usuario"></span></span>
+            <div class="encabezado-texto">
+                <h2>Mi Perfil</h2>
+                <p>Consulta y actualiza tus datos personales.</p>
+            </div>
+        </div>
+
+        <div class="contenedor-perfil tarjeta">
+
+            <div class="imagen">
+                <img id="imagen" src="imagenes/inicio_sesion.jpeg" alt="perfil">
+            </div>
+
+            <div class="perfil-datos" id="perfilDatos">
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Nombres</span>
+                    <span class="dato-valor" id="verNombre"></span>
+                    <input type="text" id="editNombre" class="oculto">
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Apellidos</span>
+                    <span class="dato-valor" id="verApellido"></span>
+                    <input type="text" id="editApellido" class="oculto">
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Tipo Documento</span>
+                    <span class="dato-valor" id="verTipoId"></span>
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Numero Documento</span>
+                    <span class="dato-valor" id="verNumeroId"></span>
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Fecha Nacimiento</span>
+                    <span class="dato-valor" id="verFechaNacimiento"></span>
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Usuario</span>
+                    <span class="dato-valor" id="verUsuario"></span>
+                </div>
+
+                <div class="dato-fila">
+                    <span class="dato-etiqueta">Rol</span>
+                    <span class="dato-valor" id="verRol"></span>
+                </div>
+
+            </div>
+
+            <p id="mensajePerfil"></p>
+
+            <div class="button-group">
+                <button class="btn btn-contorno" id="btnEditarPerfil"><span class="icono i-lapiz"></span>Editar Datos</button>
+                <button class="btn oculto" id="btnGuardarPerfil"><span class="icono i-guardar"></span>Guardar Cambios</button>
+                <button class="btn" id="btnCerrarSesionPerfil">Cerrar Sesión</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_perfil.js"></script>
+
+</body>
+
+</html>

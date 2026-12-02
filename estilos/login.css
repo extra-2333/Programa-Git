@@ -1,0 +1,245 @@
+.auth-grid{
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:22px;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0;
+    align-items:stretch;
+}
+
+.contenedor-login{
+    padding:36px;
+    border-radius:30px;
+    background:#ffffff;
+    box-shadow:0 10px 30px hsla(282,40%,40%,.1);
+}
+
+.contenedor-login h2{
+    font-size:32px;
+    font-weight:800;
+    text-transform:uppercase;
+}
+
+.auth-icono{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:54px;
+    height:54px;
+    margin-bottom:22px;
+    border-radius:50%;
+    background:hsl(293,70%,90%);
+    color:hsl(282,70%,36%);
+}
+
+.auth-icono + h2{
+    text-transform:none;
+}
+
+.contenedor-login .sub{
+    margin-top:8px;
+    font-size:14px;
+}
+
+.grupo-control{
+    margin-top:22px;
+}
+
+.grupo-control label{
+    display:block;
+    margin:16px 0 8px;
+    color:hsl(277,18%,32%);
+    font-size:13px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.grupo-control .campo-caja{
+    height:52px;
+    border-color:hsl(293,70%,90%);
+}
+
+.grupo-control .campo-caja .icono{
+    width:22px;
+    height:22px;
+}
+
+.grupo-control .campo-caja input::placeholder{
+    color:hsl(293,70%,80%);
+}
+
+.grupo-control button{
+    width:100%;
+    margin-top:26px;
+    padding:16px;
+    border:none;
+    border-radius:16px;
+    background:hsl(0,100%,78%);
+    color:#ffffff;
+    font-size:15px;
+    font-weight:700;
+    text-transform:uppercase;
+    cursor:pointer;
+    box-shadow:0 10px 22px hsla(0,100%,78%,.4);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+}
+
+.grupo-control button:hover{
+    filter:brightness(.96);
+}
+
+.info-caja{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:20px;
+    padding:14px 16px;
+    border-radius:14px;
+    background:hsl(295,50%,96%);
+    color:hsl(277,18%,32%);
+    font-size:13px;
+}
+
+.info-caja .icono{
+    color:hsl(282,70%,36%);
+}
+
+div#registro{
+    display:flex;
+    justify-content:center;
+    margin-top:16px;
+}
+
+a.registro{
+    color:hsl(277,18%,32%);
+    font-size:14px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+a.registro:hover{
+    color:hsl(0,65%,60%);
+}
+
+a.btn-volver{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    width:100%;
+    padding:14px;
+    border:1px solid hsl(288,40%,87%);
+    border-radius:14px;
+    color:hsl(282,70%,36%);
+}
+
+.auth-lateral{
+    padding:36px;
+    border-radius:30px;
+    background:hsl(293,70%,90%);
+}
+
+.auth-lateral h2{
+    font-size:32px;
+    font-weight:800;
+}
+
+.auth-lateral p{
+    margin-top:12px;
+    color:hsl(277,18%,32%);
+    font-size:15px;
+}
+
+.sobretitulo{
+    display:block;
+    margin-bottom:10px;
+    color:hsl(282,70%,36%);
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.fichas{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:18px 0;
+}
+
+.fichas span{
+    padding:8px 16px;
+    border-radius:999px;
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+    font-size:12px;
+    font-weight:700;
+}
+
+.auth-lateral > small{
+    color:hsl(277,15%,40%);
+    font-size:13px;
+}
+
+.pasos-auth{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:20px;
+}
+
+.pasos-auth > div,
+.ayuda-auth{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:14px 16px;
+    border-radius:16px;
+    background:#ffffff;
+}
+
+.pasos-auth .icono,
+.ayuda-auth .icono{
+    box-sizing:content-box;
+    padding:10px;
+    border-radius:50%;
+    background:hsl(295,50%,93%);
+    color:hsl(282,70%,36%);
+}
+
+.pasos-auth strong,
+.ayuda-auth strong{
+    display:block;
+    font-size:14px;
+}
+
+.pasos-auth small,
+.ayuda-auth small{
+    color:hsl(277,15%,52%);
+    font-size:12px;
+}
+
+.ayuda-auth{
+    margin-top:22px;
+    background:hsl(0,100%,97%);
+}
+
+.ayuda-auth .icono{
+    background:hsl(0,100%,78%);
+    color:#ffffff;
+}
+
+@media (max-width:900px){
+
+.auth-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+.auth-cabecera{
+    flex-wrap:wrap;
+}
+
+}

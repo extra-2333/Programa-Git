@@ -1,0 +1,70 @@
+.contenedor-perfil{
+    max-width:520px;
+    margin:0 auto;
+}
+
+.imagen{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+img#imagen{
+    width:84px;
+    height:84px;
+    border-radius:50%;
+    object-fit:cover;
+    background:hsl(295,50%,93%);
+}
+
+.perfil-datos{
+    padding:6px 18px;
+    border-radius:18px;
+    background:hsl(295,50%,96%);
+}
+
+.dato-fila{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    padding:13px 0;
+    border-bottom:1px solid hsl(288,40%,90%);
+}
+
+.dato-fila:last-child{
+    border-bottom:none;
+}
+
+.dato-etiqueta{
+    color:hsl(282,70%,36%);
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    white-space:nowrap;
+}
+
+.dato-valor{
+    font-size:14px;
+    text-align:right;
+    word-break:break-word;
+}
+
+.dato-fila input{
+    width:60%;
+    height:38px;
+    padding:0 12px;
+    border:1px solid hsl(288,40%,87%);
+    border-radius:12px;
+    background:#ffffff;
+    text-align:right;
+}
+
+.button-group{
+    flex-direction:column;
+}
+
+.button-group .btn{
+    width:100%;
+}

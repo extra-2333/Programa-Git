@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Producto</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/producto_form.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos" class="activo"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-caja"></span></span>
+            <div class="encabezado-texto">
+                <h2 id="tituloFormulario">Registrar producto</h2>
+                <p id="subtituloFormulario">Completa la información comercial y de inventario del producto.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <span class="encabezado-etiqueta" id="modoFormulario">Modo registro</span>
+            </div>
+        </div>
+
+        <div class="formulario-grid">
+
+            <div class="tarjeta">
+                <div class="tarjeta-cabecera">
+                    <div>
+                        <h3>Datos del producto</h3>
+                        <p class="sub">Los campos marcados forman parte del catálogo y del punto de venta.</p>
+                    </div>
+                    <span class="etiqueta" id="etiquetaRef">Nuevo</span>
+                </div>
+
+                <div class="fila-2">
+                    <div class="campo">
+                        <label for="refIn">Referencia</label>
+                        <div class="campo-caja">
+                            <span class="icono i-codigo"></span><input type="text" id="refIn">
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="nameIn">Nombre</label>
+                        <div class="campo-caja">
+                            <span class="icono i-lapiz"></span><input type="text" id="nameIn">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="fila-2">
+                    <div class="campo">
+                        <label for="catIn">Categoría</label>
+                        <div class="campo-caja">
+                            <span class="icono i-capas"></span><input type="text" id="catIn" list="listaCategorias">
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="tipoIn">Tipo</label>
+                        <div class="campo-caja">
+                            <span class="icono i-caja"></span><input type="text" id="tipoIn" list="listaTipos">
+                        </div>
+                    </div>
+                </div>
+
+                <datalist id="listaCategorias"></datalist>
+                <datalist id="listaTipos"></datalist>
+
+                <div class="fila-3">
+                    <div class="campo">
+                        <label for="priceIn">Precio</label>
+                        <div class="campo-caja">
+                            <span class="icono i-dinero"></span><input type="number" id="priceIn" min="0"><span class="unidad">COP</span>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="stockIn">Stock</label>
+                        <div class="campo-caja">
+                            <span class="icono i-capas"></span><input type="number" id="stockIn" min="0"><span class="unidad">UN.</span>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="descIn">Descuento</label>
+                        <div class="campo-caja">
+                            <span class="icono i-alerta"></span><input type="number" id="descIn" min="0" max="100"><span class="unidad">%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="descripcionIn">Descripción</label>
+                    <div class="campo-caja alta">
+                        <textarea id="descripcionIn"></textarea>
+                    </div>
+                </div>
+
+                <div class="info-caja">
+                    <span class="icono i-info"></span>
+                    <span id="infoPrecioFinal">Sin descuento aplicado. El precio se mostrará completo en el punto de venta.</span>
+                </div>
+
+                <div class="button-group">
+                    <a class="btn btn-contorno" href="productos.html"><span class="icono i-cerrar"></span>Cancelar</a>
+                    <button class="btn" id="btnGuardarProducto"><span class="icono i-guardar"></span>Guardar cambios</button>
+                </div>
+            </div>
+
+            <div class="columna">
+
+                <div class="tarjeta">
+                    <h3>Estado</h3>
+                    <p class="sub">Control de publicación y disponibilidad.</p>
+                    <div class="estado-activo">
+                        <span class="acceso-icono"><span class="icono i-check"></span></span>
+                        <div>
+                            <strong>Producto activo</strong>
+                            <small>Visible en catálogo y ventas</small>
+                        </div>
+                        <label class="interruptor">
+                            <input type="checkbox" id="activoIn" checked>
+                            <span></span>
+                        </label>
+                    </div>
+                    <div class="estado-alerta">
+                        <span class="icono i-campana"></span>
+                        <div>
+                            <strong>Alerta de stock</strong>
+                            <small>Avisar al llegar a 5 unidades</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta vista-previa">
+                    <h3>Vista previa</h3>
+                    <p class="sub">Así aparecerá en el punto de venta.</p>
+                    <div class="vista-imagen">
+                        <span class="vista-circulo"><span class="icono i-taza"></span></span>
+                    </div>
+                    <div class="vista-fila">
+                        <span class="etiqueta" id="vistaCategoria">Categoría</span>
+                        <small id="vistaRef">REF</small>
+                    </div>
+                    <h3 id="vistaNombre">Nombre del producto</h3>
+                    <p class="sub" id="vistaDetalle">0 unidades disponibles</p>
+                    <div class="vista-precio">
+                        <strong id="vistaPrecio">$0</strong>
+                        <s id="vistaPrecioAnterior"></s>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_producto_form.js"></script>
+
+</body>
+
+</html>

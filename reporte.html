@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/reporte.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes" class="activo"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-reporte"></span></span>
+            <div class="encabezado-texto">
+                <h2>Reportes administrativos</h2>
+                <p>Filtros, visualización y exportación de resultados.</p>
+            </div>
+            <div class="encabezado-acciones">
+                <button class="btn btn-exportar" id="btnExportarPDF"><span class="icono i-descarga"></span>Exportar a PDF</button>
+            </div>
+        </div>
+
+        <div class="reporte-grid">
+
+            <div class="tarjeta filtros-reporte">
+                <h3>Filtros</h3>
+                <p class="sub">Configura el alcance del reporte.</p>
+
+                <div class="filtro-grupo">
+                    <label for="tipoReporte">Tipo reporte</label>
+                    <div class="campo-caja">
+                        <select id="tipoReporte">
+                            <option value="diario">Diario</option>
+                            <option value="mensual">Mensual</option>
+                            <option value="anual">Anual</option>
+                            <option value="todos">Todos</option>
+                        </select>
+                        <span class="icono i-chevron"></span>
+                    </div>
+                </div>
+
+                <div class="filtro-grupo">
+                    <label for="fechaDesde">Fecha inicio</label>
+                    <div class="campo-caja">
+                        <input type="date" id="fechaDesde">
+                        <span class="icono i-calendario"></span>
+                    </div>
+                </div>
+
+                <div class="filtro-grupo">
+                    <label for="fechaHasta">Fecha fin</label>
+                    <div class="campo-caja">
+                        <input type="date" id="fechaHasta">
+                        <span class="icono i-calendario"></span>
+                    </div>
+                </div>
+
+                <button class="btn" id="btnGenerarReporte"><span class="icono i-reporte"></span>Generar</button>
+                <button class="btn btn-contorno" id="btnConsultarReporte"><span class="icono i-ojo"></span>Consultar reporte</button>
+                <button class="btn btn-contorno" id="btnVisualizarReporte"><span class="icono i-grafico"></span>Visualizar</button>
+            </div>
+
+            <div class="reporte-derecha">
+
+                <div class="tarjeta">
+                    <h3>Resumen</h3>
+                    <p class="sub">Vista rápida del reporte seleccionado.</p>
+                    <div class="resumen-tarjetas">
+                        <div class="resumen-item"><h4>Total Ventas</h4><p id="totalVentasNum">0</p></div>
+                        <div class="resumen-item"><h4>Ingresos</h4><p id="totalIngresos">$0</p></div>
+                        <div class="resumen-item"><h4>Productos en Stock</h4><p id="totalProductos">0</p></div>
+                        <div class="resumen-item"><h4>Stock Bajo / Agotado</h4><p id="stockBajo">0</p></div>
+                    </div>
+                </div>
+
+                <div class="tarjeta" id="graficoBarras">
+                    <h3>Visualización</h3>
+                    <p class="sub">Evolución del reporte seleccionado.</p>
+                    <div class="grafico-contenedor">
+                        <div class="barras" id="barrasChart"></div>
+                        <p id="sinDatosGrafico" class="sin-datos">No hay datos para graficar</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="tarjeta" id="historialVentas">
+            <h3>Historial de Ventas</h3>
+            <p class="sub">Ventas registradas en el rango seleccionado.</p>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th><th>Producto</th><th>Cant.</th><th>Precio U.</th><th>Total</th><th>Vendedor</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaHistorialVentas"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <h3>Estado de Inventario</h3>
+            <p class="sub">Existencias actuales por referencia.</p>
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Referencia</th><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Cantidad</th><th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaEstadoInventario"></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_reporte.js"></script>
+</body>
+
+</html>

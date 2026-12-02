@@ -1,0 +1,160 @@
+.reporte-grid{
+    display:grid;
+    grid-template-columns:320px minmax(0,1fr);
+    gap:20px;
+    align-items:start;
+    margin-bottom:20px;
+}
+
+.reporte-derecha{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contenido-principal > .tarjeta{
+    margin-bottom:20px;
+}
+
+.filtros-reporte{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.filtro-grupo{
+    padding:14px;
+    border-radius:16px;
+    background:hsl(295,50%,96%);
+}
+
+.filtro-grupo label{
+    display:block;
+    margin-bottom:8px;
+    color:hsl(282,70%,36%);
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.filtros-reporte .btn{
+    width:100%;
+}
+
+.btn-exportar{
+    background:hsl(0,100%,78%);
+}
+
+.resumen-tarjetas{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:14px;
+    margin-top:16px;
+}
+
+.resumen-item{
+    padding:16px;
+    border-radius:16px;
+    background:hsl(295,50%,96%);
+}
+
+.resumen-item h4{
+    color:hsl(282,70%,36%);
+    font-size:11px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+.resumen-item p{
+    margin-top:8px;
+    font-size:24px;
+    font-weight:800;
+}
+
+.grafico-contenedor{
+    min-height:220px;
+    margin-top:14px;
+    padding:16px;
+    border-radius:16px;
+    background:hsl(295,50%,96%);
+}
+
+.barras{
+    display:flex;
+    align-items:flex-end;
+    gap:12px;
+    height:180px;
+    padding:10px 0;
+    overflow-x:auto;
+}
+
+.barra-item{
+    display:flex;
+    flex:1;
+    flex-direction:column;
+    align-items:center;
+    min-width:50px;
+}
+
+.barra{
+    width:100%;
+    max-width:40px;
+    min-height:4px;
+    border-radius:8px 8px 0 0;
+    background:hsl(282,70%,36%);
+    transition:height .3s;
+}
+
+.barra-label{
+    margin-top:6px;
+    color:hsl(277,15%,45%);
+    font-size:10px;
+    text-align:center;
+    word-break:break-all;
+}
+
+.barra-valor{
+    margin-bottom:4px;
+    color:hsl(282,70%,36%);
+    font-size:11px;
+    font-weight:700;
+}
+
+.sin-datos{
+    padding:40px;
+    color:hsl(277,15%,55%);
+    text-align:center;
+}
+
+.estado-ok{
+    color:hsl(150,60%,30%);
+    font-weight:700;
+}
+
+.estado-bajo{
+    color:hsl(30,90%,38%);
+    font-weight:700;
+}
+
+.estado-agotado{
+    color:hsl(0,65%,48%);
+    font-weight:700;
+}
+
+.tarjeta .tabla-contenedor{
+    margin-top:14px;
+}
+
+@media (max-width:1100px){
+
+.reporte-grid{
+    grid-template-columns:minmax(0,1fr);
+}
+
+}
+
+td.estado-ok,
+td.estado-bajo,
+td.estado-agotado{
+    background:none;
+}

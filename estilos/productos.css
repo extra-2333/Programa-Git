@@ -1,0 +1,84 @@
+.contenido-busqueda{
+    width:280px;
+}
+
+.tarjeta .tabla-contenedor{
+    border:none;
+    border-radius:0;
+    background:none;
+}
+
+#producto-Tabla{
+    border-collapse:separate;
+    border-spacing:0 10px;
+}
+
+#producto-Tabla thead{
+    background:none;
+}
+
+#producto-Tabla th{
+    padding:10px 16px;
+    color:hsl(277,15%,52%);
+}
+
+#producto-Tabla td{
+    padding:14px 16px;
+    border:none;
+    background:hsl(295,50%,93%);
+    color:hsl(277,18%,32%);
+    cursor:pointer;
+    white-space:nowrap;
+}
+
+#producto-Tabla td:first-child{
+    border-radius:14px 0 0 14px;
+    font-weight:700;
+    color:hsl(274,34%,18%);
+}
+
+#producto-Tabla td:last-child{
+    border-radius:0 14px 14px 0;
+}
+
+#producto-Tabla tbody tr:hover td{
+    background:hsl(293,50%,90%);
+}
+
+#producto-Tabla tbody tr.selected td{
+    background:hsl(291,60%,86%);
+}
+
+.acciones button{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-size:13px;
+}
+
+.btn-editar{
+    background:#ffffff;
+    color:hsl(282,70%,36%);
+    border:1px solid hsl(288,40%,86%) !important;
+}
+
+.btn-eliminar{
+    background:hsl(0,100%,95%);
+    color:hsl(0,65%,52%);
+}
+
+.button-group{
+    flex-wrap:wrap;
+}
+
+@media (max-width:900px){
+
+.contenido-busqueda{
+    width:100%;
+}
+
+.tarjeta .tabla-contenedor{
+    overflow-x:auto;
+}
+
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo</title>
+    <link rel="icon" type="image/jpeg" href="imagenes/logo.jpeg">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <link rel="stylesheet" href="estilos/catalogo.css">
+</head>
+<body class="panel menu-fijo">
+
+    <header class="barra-superior">
+
+        <div class="contenedor-logo-desplegable">
+            <div class="marca">
+                <span class="marca-icono"><span class="icono i-tienda"></span></span>
+                <div class="marca-texto">
+                    <strong id="marcaTitulo">ADMIN</strong>
+                    <small id="marcaSub">Panel administrativo</small>
+                </div>
+            </div>
+            <div class="lista-desplegable-logo">
+                <a href="inicio.html"><span class="icono i-inicio"></span>Inicio</a>
+                <a href="productos.html" id="lateral-productos" class="activo"><span class="icono i-caja"></span>Productos</a>
+                <a href="inventario.html" id="lateral-inventario"><span class="icono i-capas"></span>Inventario</a>
+                <a href="venta.html" id="lateral-ventas"><span class="icono i-bolsa"></span>Venta</a>
+                <a href="reporte.html" id="lateral-reportes"><span class="icono i-reporte"></span>Reporte</a>
+            </div>
+        </div>
+
+        <div class="contenedor-desplegable">
+            <div class="usuario-tarjeta">
+                <img id="boton" src="imagenes/inicio_sesion.jpeg" alt="Menú">
+                <div>
+                    <strong id="nombreLateral">Invitado</strong>
+                    <small id="estadoLateral">Sin sesión</small>
+                </div>
+            </div>
+            <div id="publico" class="lista-desplegable">
+                <a href="iniciar_sesion.html">Iniciar Sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+
+            <div id="privado" class="lista-desplegable oculto">
+                <a href="perfil.html" id="menu-perfil">Perfil</a>
+                <a href="configuracion.html" id="menu-configuracion">Configuración</a>
+                <a href="#" id="btn-cerrar">Cerrar Sesión</a>
+            </div>
+        </div>
+
+    </header>
+
+    <div class="contenido-principal">
+        <div class="encabezado-pagina">
+            <span class="encabezado-icono"><span class="icono i-caja"></span></span>
+            <div class="encabezado-texto">
+                <h2>Consulta de productos</h2>
+                <p>Vista rápida para usuario</p>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-cabecera">
+                <div>
+                    <h3>Filtros</h3>
+                    <p class="sub">Categoría, tipo y descuento</p>
+                </div>
+                <span class="etiqueta"><span class="icono i-sliders"></span>3 filtros</span>
+            </div>
+            <div class="filtros-selects">
+                <label class="filtro-select">
+                    <small>Categoría</small>
+                    <div>
+                        <select id="filtroCategoria">
+                            <option value="todos">Todas</option>
+                        </select>
+                        <span class="icono i-chevron"></span>
+                    </div>
+                </label>
+                <label class="filtro-select">
+                    <small>Tipo</small>
+                    <div>
+                        <select id="filtroTipo">
+                            <option value="todos">Todos</option>
+                        </select>
+                        <span class="icono i-chevron"></span>
+                    </div>
+                </label>
+                <label class="filtro-select">
+                    <small>Descuento</small>
+                    <div>
+                        <select id="filtroDescuento">
+                            <option value="todos">Todos</option>
+                        </select>
+                        <span class="icono i-chevron"></span>
+                    </div>
+                </label>
+            </div>
+        </div>
+
+        <div class="tarjeta resultados">
+            <div class="tarjeta-cabecera">
+                <div>
+                    <h3>Resultados</h3>
+                    <p class="sub">Vista clara para revisión rápida</p>
+                </div>
+                <button class="etiqueta boton-etiqueta" id="btnBuscarCatalogo"><span class="icono i-lupa"></span>Buscar</button>
+            </div>
+            <div class="catalogo-tabla">
+                <div class="catalogo-fila catalogo-encabezado">
+                    <span>Categoría</span>
+                    <span>Tipo</span>
+                    <span>Descuento</span>
+                </div>
+                <div id="catalogoGrid"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script/script_menu.js"></script>
+    <script src="script/script_inicio_sesion.js"></script>
+    <script src="script/script_catalogo.js"></script>
+
+</body>
+
+</html>
